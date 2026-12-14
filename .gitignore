@@ -1,0 +1,26 @@
+# Private workspaces. Only anonymized examples belong in Git.
+.jit-coach/
+!/examples/**/.jit-coach/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local files
+.env
+.env.*
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*~
