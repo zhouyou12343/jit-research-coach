@@ -48,7 +48,7 @@ Use an Agent Skills client that can run **Python 3.9+** and write to the project
 From your project, run the following with Node.js 22.20+ and select your client.
 
 ```sh
-npx skills add <owner>/jit-research-coach
+npx skills add zhouyou12343/jit-research-coach
 ```
 
 ### Codex
