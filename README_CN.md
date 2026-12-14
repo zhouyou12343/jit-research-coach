@@ -48,7 +48,7 @@ flowchart TD
 使用 Node.js 22.20 或更高版本，在项目目录运行以下命令，按提示选择客户端。
 
 ```sh
-npx skills add <owner>/jit-research-coach
+npx skills add zhouyou12343/jit-research-coach
 ```
 
 ### Codex
