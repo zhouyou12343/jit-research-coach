@@ -56,7 +56,7 @@ npx skills add zhouyou12343/jit-research-coach
 把以下请求粘贴到 Codex 对话框。
 
 ```text
-$skill-installer Install https://github.com/<owner>/jit-research-coach/tree/main/skills/jit-research-coach
+$skill-installer Install https://github.com/zhouyou12343/jit-research-coach/tree/main/skills/jit-research-coach
 ```
 
 ### 手动复制
